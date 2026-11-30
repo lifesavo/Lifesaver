@@ -190,6 +190,14 @@ export function HomeScreen() {
           <span className="block text-sm">Every rewards card on your phone. Tap one at checkout to show its barcode.</span>
         </span>
       </Link>
+      <Link href="/habits" className="flex items-center gap-3 rounded-3xl bg-lime px-4 py-4 text-ink">
+        <span className="text-4xl" aria-hidden="true">🔥</span>
+        <span>
+          <span className="block text-xs font-bold tracking-wide uppercase">New · Free</span>
+          <span className="block font-serif text-2xl leading-tight">Habits</span>
+          <span className="block text-sm">Water, steps, reading, no-spend days. One tap a day keeps the streak alive.</span>
+        </span>
+      </Link>
       <ReceiptsHomeCard />
       <Link href="/plan" className="block rounded-3xl bg-gradient-to-br from-[#ff7a18] via-[#e01470] to-[#6d28d9] px-4 py-4 text-white">
         <p className="text-xs font-bold tracking-wide text-lime uppercase">New · Free</p>
