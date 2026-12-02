@@ -81,6 +81,9 @@ export function BillsScreen() {
         Bank linking is coming soon. These are example bills, not yours, so you can see how it
         works. Cancel and negotiate will be Premium ({PREMIUM_PRICE_LABEL}/mo). Nothing is sent to any company.
       </DemoNote>
+      <Link href="/subscriptions" className="block rounded-2xl bg-gold px-3 py-3 text-sm text-ink">
+        <span className="font-semibold">Track your real subscriptions now.</span> Type them into Subscriptions for monthly totals, renewal and free-trial reminders. Saved on your phone.
+      </Link>
 
       <ul className="space-y-3">
         {sorted.map((item) => {

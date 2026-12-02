@@ -206,6 +206,14 @@ export function HomeScreen() {
           <span className="block text-sm">One tap saves where you parked, with a meter timer and walking directions back.</span>
         </span>
       </Link>
+      <Link href="/subscriptions" className="flex items-center gap-3 rounded-3xl bg-gold px-4 py-4 text-ink">
+        <span className="text-4xl" aria-hidden="true">🔁</span>
+        <span>
+          <span className="block text-xs font-bold tracking-wide uppercase">New · Free</span>
+          <span className="block font-serif text-2xl leading-tight">Subscriptions</span>
+          <span className="block text-sm">Every streaming, app and gym charge in one list, with monthly totals and free-trial alerts.</span>
+        </span>
+      </Link>
       <ReceiptsHomeCard />
       <Link href="/plan" className="block rounded-3xl bg-gradient-to-br from-[#ff7a18] via-[#e01470] to-[#6d28d9] px-4 py-4 text-white">
         <p className="text-xs font-bold tracking-wide text-lime uppercase">New · Free</p>
